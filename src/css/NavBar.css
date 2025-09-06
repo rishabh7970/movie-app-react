@@ -1,0 +1,109 @@
+/* Core navbar styles */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Pushes left & right containers apart */
+    align-items: center;
+    padding: 1rem 2rem;
+    z-index: 1000;
+    background-color: var(--navbar-bg);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Prevent content from hiding behind navbar */
+body {
+    padding-top: 70px;
+}
+
+/* Left container: logo + links */
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.navbar-brand a {
+    font-size: 1.6rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* Individual nav links */
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s, transform 0.2s;
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+}
+
+/* Theme toggle button (on right) */
+.theme-toggle {
+    background: none;
+    border: none;
+    color: inherit;
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+/* Light theme */
+body.light-theme {
+    --navbar-bg: #ffffff;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+body.light-theme .nav-link {
+    color: #333;
+}
+
+body.light-theme .nav-link:hover {
+    color: #007bff;
+}
+
+/* Dark theme */
+body.dark-theme {
+    --navbar-bg: #1e1e2f;
+    background-color: #121212;
+    color: #f0f0f0;
+}
+
+body.dark-theme .nav-link {
+    color: #dddddd;
+}
+
+body.dark-theme .nav-link:hover {
+    color: #00d1b2;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .navbar-left,
+    .navbar-links {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}

@@ -1,0 +1,78 @@
+.favourites-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.favourites-page h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.favourites-empty {
+  text-align: center;
+  margin-top: 5rem;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.favourites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+.movie-card {
+  width: 100%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s;
+  position: relative;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-poster img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.movie-overlay {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+
+.favourite-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: red;
+  transition: transform 0.2s;
+}
+
+.favourite-btn:hover {
+  transform: scale(1.2);
+}
+
+.movie-info {
+  padding: 0.8rem;
+  text-align: center;
+}
+
+.movie-info h3 {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.movie-info p {
+  color: #777;
+  font-size: 0.9rem;
+}
